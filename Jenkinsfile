@@ -5,15 +5,15 @@
 
 
 
-def user        = "elevy99927"              // your name: Docker Hub user AND gitops file name
-def appname     = "helloworld"
+def user        = "lizaaliza"              // your name: Docker Hub user AND gitops file name
+def appname     = "PerfReview"
 def appimage    = "${user}/${appname}"      // docker.io/<user>/helloworld
 def apptag      = "${env.BUILD_NUMBER}"
 def envName     = "dev"
-def department  = "devops"
+def department  = "hr"
 
 def gitopsRepo  = "github.com/elevy99927-demos/gitops.git"
-def gitopsFile  = "systems/${department}/${envName}/${user}.yaml"
+def gitopsFile  = "systems/${department}/${envName}/${appname}.yaml"
 
 podTemplate(containers: [
       containerTemplate(name: 'jnlp', image: 'jenkins/inbound-agent', ttyEnabled: true),
