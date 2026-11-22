@@ -6,7 +6,7 @@
 
 
 def user        = "lizaaliza"              // your name: Docker Hub user AND gitops file name
-def appname     = "PerfReview"
+def appname     = "perfreview"
 def appimage    = "${user}/${appname}"      // docker.io/<user>/helloworld
 def apptag      = "${env.BUILD_NUMBER}"
 def envName     = "dev"
